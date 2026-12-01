@@ -1,0 +1,11 @@
+{
+  "name": "حسابداری کارخانه",
+  "short_name": "حسابداری",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d0b",
+  "theme_color": "#080d0b",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": []
+}
